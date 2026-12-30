@@ -8,15 +8,15 @@ Language-Guided Sparse Relation Querying (LGSRQ) recognizes social behavior from
 
 The benchmark contains **500 clips** comprising **16,028 annotated frames** from **14 recording scenes**. For each clip, we select two target pigs in the source video and crop the frame sequence around them. We annotate 26 two-dimensional keypoints per pig in the cropped frames and track each pig's identity throughout the clip. Each clip has one behavior label.
 
-The [`dataset/`](dataset/) directory contains one example clip per class. The two images in each row show an earlier and a later frame from the same clip. Red and blue skeletons distinguish the two pigs. Open a sequence to browse all its frames in order.
+The [`dataset/`](dataset/) directory contains one example clip per class. Each row shows the same eight-second loop with and without the video background. Red and blue skeletons distinguish the two pigs. Open a sequence to browse all its frames in order.
 
-| Behavior | Earlier frame | Later frame | Example sequence |
+| Behavior | RGB + skeletons | Skeletons only | Example sequence |
 | --- | --- | --- | --- |
-| Fighting | <img src="dataset/fighting/e_11/overlay_00015.jpg" width="235" alt="Fighting, frame 15"> | <img src="dataset/fighting/e_11/overlay_00044.jpg" width="235" alt="Fighting, frame 44"> | [60 frames](dataset/fighting/e_11/) |
-| Mounting | <img src="dataset/mount/h_8/overlay_00013.jpg" width="235" alt="Mounting, frame 13"> | <img src="dataset/mount/h_8/overlay_00040.jpg" width="235" alt="Mounting, frame 40"> | [54 frames](dataset/mount/h_8/) |
-| Tail biting | <img src="dataset/tailbite/a_1/overlay_00009.jpg" width="235" alt="Tail biting, frame 9"> | <img src="dataset/tailbite/a_1/overlay_00026.jpg" width="235" alt="Tail biting, frame 26"> | [36 frames](dataset/tailbite/a_1/) |
-| No interaction | <img src="dataset/no_interaction/e_9/overlay_00014.jpg" width="235" alt="No interaction, frame 14"> | <img src="dataset/no_interaction/e_9/overlay_00040.jpg" width="235" alt="No interaction, frame 40"> | [55 frames](dataset/no_interaction/e_9/) |
-| Social contact | <img src="dataset/social_contact/f_5/overlay_00010.jpg" width="235" alt="Social contact, frame 10"> | <img src="dataset/social_contact/f_5/overlay_00030.jpg" width="235" alt="Social contact, frame 30"> | [41 frames](dataset/social_contact/f_5/) |
+| Fighting | <img src="assets/previews/fighting_overlay.gif" width="235" alt="Fighting, annotated video of the two pigs"> | <img src="assets/previews/fighting_skeleton.gif" width="235" alt="Fighting, synchronized red and blue skeletons on white"> | [60 frames](dataset/fighting/e_11/) |
+| Mounting | <img src="assets/previews/mount_overlay.gif" width="235" alt="Mounting, annotated video of the two pigs"> | <img src="assets/previews/mount_skeleton.gif" width="235" alt="Mounting, synchronized red and blue skeletons on white"> | [54 frames](dataset/mount/h_8/) |
+| Tail biting | <img src="assets/previews/tailbite_overlay.gif" width="235" alt="Tail biting, annotated video of the two pigs"> | <img src="assets/previews/tailbite_skeleton.gif" width="235" alt="Tail biting, synchronized red and blue skeletons on white"> | [36 frames](dataset/tailbite/a_1/) |
+| No interaction | <img src="assets/previews/no_interaction_overlay.gif" width="235" alt="No interaction, annotated video of the two pigs"> | <img src="assets/previews/no_interaction_skeleton.gif" width="235" alt="No interaction, synchronized red and blue skeletons on white"> | [55 frames](dataset/no_interaction/e_9/) |
+| Social contact | <img src="assets/previews/social_contact_overlay.gif" width="235" alt="Social contact, annotated video of the two pigs"> | <img src="assets/previews/social_contact_skeleton.gif" width="235" alt="Social contact, synchronized red and blue skeletons on white"> | [41 frames](dataset/social_contact/f_5/) |
 
 <details>
 <summary><strong>26 keypoints and their seven body-part groups</strong></summary>
